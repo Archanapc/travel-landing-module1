@@ -1,139 +1,295 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Travel page</title>
-    <link rel="stylesheet" href="./css/style.css">
+    <title>Trabook - Travel Website</title>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindplus/elements@1" type="module"></script>
     <link href="https://fonts.googleapis.com/css2?family=Volkhov:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
 
-<body class="bg-gray-100">
-    <div class="mx-auto max-w-5xl">
-        <header>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Trabook</a>
 
-            <nav class="relative bg-gray-100">
-                <div class="px-2 sm:px-6 lg:px-8">
-                    <div class="relative flex h-16 items-center justify-between p-6 lg:px-8">
-                        <div class="absolute inset-y-0 left-0 flex items-center sm:hidden">
-                            <!-- Mobile menu button-->
-                            <button type="button" command="--toggle" commandfor="mobile-menu"
-                                class="relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 hover:bg-white/5 hover:text-white focus:outline-2 focus:-outline-offset-1 focus:outline-indigo-500">
-                                <span class="absolute -inset-0.5"></span>
-                                <span class="sr-only">Open main menu</span>
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                                    data-slot="icon" aria-hidden="true" class="size-6 in-aria-expanded:hidden">
-                                    <path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" stroke-linecap="round"
-                                        stroke-linejoin="round" />
-                                </svg>
-                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"
-                                    data-slot="icon" aria-hidden="true" class="size-6 not-in-aria-expanded:hidden">
-                                    <path d="M6 18 18 6M6 6l12 12" stroke-linecap="round" stroke-linejoin="round" />
-                                </svg>
-                            </button>
-                        </div>
-                        <div class="flex flex-1 items-center justify-between sm:items-stretch sm:justify-start">
-                            <div class="flex shrink-0 items-center">
-                                <h2>Trabook</h2>
-                            </div>
-                            <div class="hidden sm:ml-6 sm:block">
-                                <div class="flex space-x-4">
+            <button class="menu-toggle" id="menuBtn"
+                type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
 
-                                    <a href="#"
-                                        class="rounded-md px-3 py-2 text-sm font-medium text-black hover:bg-white/5 hover:text-dark">Home</a>
-                                    <a href="#"
-                                        class="rounded-md px-3 py-2 text-sm font-medium text-black hover:bg-white/5 hover:text-dark">Projects</a>
-                                    <a href="#"
-                                        class="rounded-md px-3 py-2 text-sm font-medium text-black hover:bg-white/5 hover:text-dark">Calendar</a>
-                                </div>
-                            </div>
-                        </div>
-                        <div
-                            class="absolute inset-y-0 right-0 flex items-center pr-2 gap-3 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
-                            <button class="text-orange-500 py-2">Login</button>
-                            <button class="bg-orange-500 text-white py-2 px-6 rounded">signUp</button>
-                            </button>
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#contact">Contact</a>
+            </div>
 
+            <div class="nav-actions">
+                <a href="#contact" class="login-btn">Login</a>
+                <a href="#contact" class="signup-btn">Sign Up</a>
+            </div>
+        </nav>
+    </header>
 
-                        </div>
-                    </div>
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>
+                        Get started your exciting
+                        <span>journey</span> with us.
+                    </h1>
+
+                    <p>
+                        A team of experienced tourism professionals will provide
+                        you with the best advice and tips for your desired place.
+                    </p>
+
+                    <a href="#destinations" class="primary-btn">
+                        Discover Now
+                    </a>
                 </div>
 
-                <el-disclosure id="mobile-menu" hidden class="block sm:hidden">
-                    <div class="space-y-1 px-2 pt-2 pb-3">
-                        <!-- Current: "bg-gray-900 text-white", Default: "text-gray-300 hover:bg-white/5 hover:text-white" -->
-                        <a href="#" aria-current="page"
-                            class="block rounded-md bg-gray-900 px-3 py-2 text-base font-medium text-white">Dashboard</a>
-                        <a href="#"
-                            class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Team</a>
-                        <a href="#"
-                            class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Projects</a>
-                        <a href="#"
-                            class="block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-white/5 hover:text-white">Calendar</a>
-                    </div>
-                </el-disclosure>
-            </nav>
+                <div class="hero-image">
+                    <img src="./images/person.png" alt="Traveller ready for a journey">
+                </div>
+            </div>
+        </section>
 
 
+        <section class="search-section">
+            <div class="search-bar">
 
-        </header>
-
-        <main>
-            <section id="home">
-                <div class="flex flex-row items-center">
-                    <div class="flex flex-col gap-4 mt-8">
-                        <h1 class="font-volkhov text-4xl font-bold leading-tight">Get started your exciting <span
-                                class="text-orange-500">journey</span> with us.</h1>
-                        <p class="mt-6 text-lg text-gray-500">A Team of experienced tourism professionals will provide
-                            you with the best advice and tips
-                            for your
-                            desire place.</p>
-                        <button type="button"
-                            class="w-fit border border-orange-500 text-orange-500 px-5 py-3 rounded-md hover:bg-orange-500 hover:text-white transition">
-                            Discover Now
-                        </button>
-                    </div>
-
-                    <img src="./images/person.png" alt="">
+                <div class="search-item">
+                    <h3>Location</h3>
+                    <p>Where are you going?</p>
                 </div>
 
-
-            </section>
-            <section class="py-20">
-                <div class="flex flex-row gap-6 bg-white p-5 w-[90%] md:w-[70%] mx-auto">
-                    <div>
-                        <h3 class="font-bold">Location</h3>
-                        <p class="text-gray-500">Where are you going</p>
-                    </div>
-
-                    <div>
-                        <h3 class="font-bold">Date</h3>
-                        <p class="text-gray-500">when you will go</p>
-                    </div>
-                    <div>
-                        <h3 class="font-bold">Guest</h3>
-                        <p class="text-gray-500">Number of guest</p>
-                    </div>
-                    <div>
-                        <button type="button" class="bg-orange-500 rounded-md px-5 py-3 text-white">Explore Now</button>
-                    </div>
+                <div class="search-item">
+                    <h3>Date</h3>
+                    <p>When will you go?</p>
                 </div>
-            </section>
 
-            <section class="py-20">
-                <div class="bg-slate-100">
-                    <h1 class="text-4xl font-bold leading-tight">Things you need <span class="text-orange-500">to
-                            do</span> </h1>
-                    <p class="text-gray-500">We ensure that you'll embark on a perfectly planned, safe vacation at a price you can afford</p>
+                <div class="search-item">
+                    <h3>Guest</h3>
+                    <p>Number of guests</p>
                 </div>
-            </section>
 
-        </main>
-        <footer></footer>
-    </div>
+                <div class="search-button">
+                    <a href="#destinations" class="primary-btn">
+                        Explore Now
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+            <div class="section-heading">
+                <h2>Our <span>Features</span></h2>
+                <p>
+                    We ensure that you'll embark on a perfectly planned,
+                    safe vacation at a price you can afford.
+                </p>
+            </div>
+
+            <div class="features-container">
+
+                <div class="features-image">
+                    <img src="./images/images (1).jpeg" alt="Beautiful travel destination">
+                </div>
+
+                <div class="features-list">
+                    <ul>
+                        <li><span>🌍</span> Explore Destinations</li>
+                        <li><span>✈️</span> Smart Trip Planning</li>
+                        <li><span>🏨</span> Hotel & Accommodation</li>
+                        <li><span>📍</span> Travel Recommendations</li>
+                        <li><span>🎒</span> Easy Booking</li>
+                        <li><span>❤️</span> Save Your Favorites</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Destinations Section -->
+        <section id="destinations" class="destinations-section">
+
+            <div class="section-heading">
+                <span class="section-subtitle">Explore the World</span>
+                <h2>Popular Destinations</h2>
+                <p>
+                    Discover beautiful places and make unforgettable memories.
+                </p>
+            </div>
+
+            <div class="destination-grid">
+
+                <article class="destination-card">
+                    <img src="./images/Greece.jpeg" alt="Santorini, Greece">
+
+                    <div class="destination-content">
+                        <h3>Santorini, Greece</h3>
+                        <p>
+                            Experience beautiful white buildings, blue domes,
+                            stunning sunsets, and crystal-clear waters.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="./images/Bali.jpeg" alt="Bali, Indonesia">
+
+                    <div class="destination-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>
+                            Explore tropical beaches, lush green landscapes,
+                            beautiful temples, and peaceful resorts.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="destination-card">
+                    <img src="./images/paris.jpeg" alt="Paris, France">
+
+                    <div class="destination-content">
+                        <h3>Paris, France</h3>
+                        <p>
+                            Enjoy the romantic atmosphere, iconic Eiffel Tower,
+                            charming streets, and delicious cuisine.
+                        </p>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+
+            <div class="section-heading">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2>Contact Us</h2>
+                <p>
+                    Have questions or need help planning your trip?
+                    Send us a message.
+                </p>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="contactForm">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name"
+                            placeholder="Enter your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Enter your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Write your message..." required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        Send Message
+                    </button>
+
+                    <p id="formMessage" class="form-message"></p>
+
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-top">
+
+                <div class="footer-brand">
+                    <h2>Trabook</h2>
+                    <p>Explore the world, one journey at a time.</p>
+                </div>
+
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#destinations">Destinations</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+            </div>
+
+            <hr>
+
+            <p class="copyright">
+                &copy; 2026 Trabook. All rights reserved.
+            </p>
+
+        </div>
+    </footer>
+
+    <!-- Mobile Menu and Form JavaScript -->
+    <script>
+        // Mobile navigation menu
+        const menuBtn = document.getElementById("menuBtn");
+        const navLinks = document.getElementById("navLinks");
+
+        menuBtn.addEventListener("click", function () {
+            navLinks.classList.toggle("active");
+
+            const isExpanded = navLinks.classList.contains("active");
+            menuBtn.setAttribute("aria-expanded", isExpanded);
+        });
+
+        // Close mobile menu after clicking a link
+        document.querySelectorAll(".nav-links a").forEach(function (link) {
+            link.addEventListener("click", function () {
+                navLinks.classList.remove("active");
+                menuBtn.setAttribute("aria-expanded", "false");
+            });
+        });
+
+        // Contact form validation and confirmation
+        const contactForm = document.getElementById("contactForm");
+        const formMessage = document.getElementById("formMessage");
+
+        contactForm.addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+
+            if (!name || !email || !message) {
+                formMessage.textContent = "Please fill in all the fields.";
+                formMessage.className = "form-message error";
+                return;
+            }
+
+            formMessage.textContent = "Thank you! Your message has been received.";
+            formMessage.className = "form-message success";
+
+            contactForm.reset();
+        });
+    </script>
+
 </body>
-
 </html>
